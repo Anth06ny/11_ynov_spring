@@ -22,8 +22,6 @@ class StudentDTO(val name:String, val note : Int)
     @field:NotBlank(message = "Il faut un message")
     var message : String = "")    {
 
-
-
 }
 
 
@@ -37,3 +35,12 @@ data class MyMetaData(
     val llmModel: String,
     val requestsRemaining: Long
 )
+
+class MovieEntity (
+    var id: Long? = null,
+    var title: String? = null,
+    var length: Int? = null
+)
+
+class HeterosResponseDTO(val _embedded:EmbeddedDTO)
+class EmbeddedDTO(val movies: List<MovieEntity>)

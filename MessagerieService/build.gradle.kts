@@ -34,6 +34,8 @@ repositories {
 }
 
 dependencies {
+
+    implementation("org.springframework.boot:spring-boot-starter-restclient")
     implementation("org.springdoc:springdoc-openapi-starter-webmvc-ui:3.2.0")
     implementation("org.springframework.ai:spring-ai-starter-model-google-genai")
     implementation("org.springframework.boot:spring-boot-starter-data-jpa")
