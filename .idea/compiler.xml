@@ -2,9 +2,15 @@
 <project version="4">
   <component name="JavacSettings">
     <option name="ADDITIONAL_OPTIONS_OVERRIDE">
+      <module name="EurekaServer" options="-parameters" />
+      <module name="EurekaServer.main" options="-parameters" />
+      <module name="EurekaServer.test" options="-parameters" />
       <module name="MessagerieService" options="-parameters" />
       <module name="MessagerieService.main" options="-parameters" />
       <module name="MessagerieService.test" options="-parameters" />
+      <module name="MoviesService" options="-parameters" />
+      <module name="MoviesService.main" options="-parameters" />
+      <module name="MoviesService.test" options="-parameters" />
       <module name="SpringReactifExemple" options="-parameters" />
       <module name="SpringReactifExemple.main" options="-parameters" />
       <module name="SpringReactifExemple.test" options="-parameters" />

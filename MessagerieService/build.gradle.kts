@@ -9,6 +9,7 @@ plugins {
     kotlin("plugin.jpa") version "2.3.21"
 }
 val springAiVersion by extra("2.0.1")
+val springCloudVersion by extra("2025.1.5")
 
 group = "org.example"
 version = "0.0.1-SNAPSHOT"
@@ -42,6 +43,7 @@ dependencies {
     implementation("org.springframework.boot:spring-boot-starter-webmvc")
     implementation("org.jetbrains.kotlin:kotlin-reflect")
     implementation("org.springframework.boot:spring-boot-starter-websocket")
+    implementation("org.springframework.cloud:spring-cloud-starter-netflix-eureka-client")
     implementation("org.thymeleaf.extras:thymeleaf-extras-springsecurity6")
     implementation("tools.jackson.module:jackson-module-kotlin")
     testImplementation("org.springframework.security:spring-security-test")
@@ -66,6 +68,7 @@ kotlin {
 dependencyManagement {
     imports {
         mavenBom("org.springframework.ai:spring-ai-bom:$springAiVersion")
+        mavenBom("org.springframework.cloud:spring-cloud-dependencies:$springCloudVersion")
     }
 }
 
