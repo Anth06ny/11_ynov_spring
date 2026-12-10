@@ -25,6 +25,7 @@ val springBootAdminVersion by extra("4.1.2")
 
 dependencies {
     implementation("de.codecentric:spring-boot-admin-starter-client")
+    implementation("io.micrometer:micrometer-tracing-bridge-brave")
     implementation("org.springframework.boot:spring-boot-h2console")
     implementation("org.springframework.boot:spring-boot-starter-actuator")
     implementation("org.springframework.boot:spring-boot-starter-data-jpa")
@@ -32,6 +33,7 @@ dependencies {
     implementation("org.springframework.boot:spring-boot-starter-webmvc")
     implementation("org.jetbrains.kotlin:kotlin-reflect")
     implementation("org.springdoc:springdoc-openapi-starter-webmvc-ui:3.2.1")
+    implementation("org.springframework.boot:spring-boot-starter-zipkin")
     implementation("org.springframework.cloud:spring-cloud-starter-netflix-eureka-client")
     implementation("tools.jackson.module:jackson-module-kotlin")
     developmentOnly("org.springframework.boot:spring-boot-devtools")

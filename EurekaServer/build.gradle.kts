@@ -22,7 +22,9 @@ repositories {
 extra["springCloudVersion"] = "2026.0.0"
 
 dependencies {
+    implementation("io.micrometer:micrometer-tracing-bridge-brave")
     implementation("org.jetbrains.kotlin:kotlin-reflect")
+    implementation("org.springframework.boot:spring-boot-starter-zipkin")
     implementation("org.springframework.cloud:spring-cloud-starter-netflix-eureka-server")
     developmentOnly("org.springframework.boot:spring-boot-devtools")
     testImplementation("org.springframework.boot:spring-boot-starter-test")

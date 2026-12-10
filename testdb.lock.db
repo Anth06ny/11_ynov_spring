@@ -1,6 +1,6 @@
 #FileLock
-#Thu Dec 10 10:26:42 CET 2026
+#Thu Dec 10 11:50:00 CET 2026
+server=10.70.0.148\:53941
 hostName=PC_Pro
-id=1a25f46c126b78080e0149a5bd0e5b2456ff3880686
 method=file
-server=10.70.0.148\:61172
+id=1a25f930484101f7cdbba4803b47a949d8de67b5e85

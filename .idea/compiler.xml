@@ -8,6 +8,9 @@
       <module name="EurekaServer" options="-parameters" />
       <module name="EurekaServer.main" options="-parameters" />
       <module name="EurekaServer.test" options="-parameters" />
+      <module name="GatewayService" options="-parameters" />
+      <module name="GatewayService.main" options="-parameters" />
+      <module name="GatewayService.test" options="-parameters" />
       <module name="MessagerieService" options="-parameters" />
       <module name="MessagerieService.main" options="-parameters" />
       <module name="MessagerieService.test" options="-parameters" />
