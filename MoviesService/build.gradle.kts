@@ -1,7 +1,7 @@
 plugins {
     kotlin("jvm") version "2.4.21"
     kotlin("plugin.spring") version "2.4.21"
-    id("org.springframework.boot") version "4.2.0"
+    id("org.springframework.boot") version "4.1.3"
     id("io.spring.dependency-management") version "1.1.7"
     kotlin("plugin.jpa") version "2.4.21"
 }
@@ -20,10 +20,13 @@ repositories {
     mavenCentral()
 }
 
-extra["springCloudVersion"] = "2026.0.0"
+extra["springCloudVersion"] = "2025.1.2"
+val springBootAdminVersion by extra("4.1.2")
 
 dependencies {
+    implementation("de.codecentric:spring-boot-admin-starter-client")
     implementation("org.springframework.boot:spring-boot-h2console")
+    implementation("org.springframework.boot:spring-boot-starter-actuator")
     implementation("org.springframework.boot:spring-boot-starter-data-jpa")
     implementation("org.springframework.boot:spring-boot-starter-data-rest")
     implementation("org.springframework.boot:spring-boot-starter-webmvc")
@@ -43,6 +46,7 @@ dependencies {
 dependencyManagement {
     imports {
         mavenBom("org.springframework.cloud:spring-cloud-dependencies:${property("springCloudVersion")}")
+        mavenBom("de.codecentric:spring-boot-admin-dependencies:$springBootAdminVersion")
     }
 }
 

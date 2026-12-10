@@ -2,6 +2,9 @@
 <project version="4">
   <component name="JavacSettings">
     <option name="ADDITIONAL_OPTIONS_OVERRIDE">
+      <module name="AdminService" options="-parameters" />
+      <module name="AdminService.main" options="-parameters" />
+      <module name="AdminService.test" options="-parameters" />
       <module name="EurekaServer" options="-parameters" />
       <module name="EurekaServer.main" options="-parameters" />
       <module name="EurekaServer.test" options="-parameters" />
